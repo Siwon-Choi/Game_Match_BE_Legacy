@@ -1,0 +1,14 @@
+# Local runtime configuration and secrets
+.env
+.env.*
+!*.example
+gradle.properties
+src/main/resources/application*.properties
+
+# Build artifacts and local tooling
+.gradle/
+build/
+out/
+.idea/
+*.class
+*.log
